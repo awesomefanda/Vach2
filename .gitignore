@@ -1,0 +1,38 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment files
+.env
+
+# Database files (do not commit local DB dumps)
+data/vach.db
+data/vach.db-journal
+data/raw/
+data/processed/
+*.db
+*.sqlite
+*.sqlite3
+
+# ChromaDB (vector DB)
+data/chromadb/
+
+# Logs
+logs/
+*.log
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
